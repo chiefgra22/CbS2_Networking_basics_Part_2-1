@@ -1,0 +1,21 @@
+Mar 06 22:02:17.488 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Mar 06 22:02:17.488 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 43479.
+Mar 06 22:02:17.493 HYPERVISOR: exec_cmd: hypervisor version 
+Mar 06 22:02:17.493 HYPERVISOR: exec_cmd: hypervisor working_dir /root/GNS3/projects/my_pro_adm_2_2/project-files/dynamips 
+Mar 06 22:02:17.493 GENERAL: working_dir=/root/GNS3/projects/my_pro_adm_2_2/project-files/dynamips
+Mar 06 22:02:17.493 HYPERVISOR: exec_cmd: hypervisor working_dir /root/GNS3/projects/my_pro_adm_2_2/project-files/dynamips/babca3db-17e7-4e60-a59c-9754aa8ac2b9 
+Mar 06 22:02:17.493 GENERAL: working_dir=/root/GNS3/projects/my_pro_adm_2_2/project-files/dynamips/babca3db-17e7-4e60-a59c-9754aa8ac2b9
+Mar 06 22:02:17.493 HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+Mar 06 22:02:17.493 VM: VM R1 created.
+Mar 06 22:02:17.493 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5002 
+Mar 06 22:02:17.494 HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+Mar 06 22:02:17.494 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Mar 06 22:02:17.494 HYPERVISOR: exec_cmd: vm get_status R1 
+Mar 06 22:02:17.494 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60aa5f14 
+Mar 06 22:02:17.495 HYPERVISOR: exec_cmd: vm set_ios R1 /root/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Mar 06 22:02:17.495 HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c401.a624.0000 
+Mar 06 22:02:17.495 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Mar 06 22:02:17.495 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+Mar 06 22:02:17.545 HYPERVISOR: exec_cmd: nio create_udp udp-1b8f407e-d1c5-4eb9-a729-d33db6357854 10002 127.0.0.1 10003 
+Mar 06 22:02:17.751 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-1b8f407e-d1c5-4eb9-a729-d33db6357854 
+Mar 06 22:02:17.752 HYPERVISOR: exec_cmd: vm get_status R1 
